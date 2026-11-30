@@ -1,5 +1,9 @@
 # The Solana One-Liner Open — make.fun entry
 
+[![make.fun · u-hamsyh-the-solana-one-liner-open-d06f1b73](https://make.fun/badge/u-hamsyh-the-solana-one-liner-open-d06f1b73.svg)](https://make.fun/bounty/u-hamsyh-the-solana-one-liner-open-d06f1b73?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-the-solana-one-liner-open-d06f1b73)
+[![rank](https://make.fun/badge/u-hamsyh-the-solana-one-liner-open-d06f1b73/Xutep/makefun-u-hamsyh-the-solana-one-liner-open-d06f1b73/rank.svg)](https://make.fun/bounty/u-hamsyh-the-solana-one-liner-open-d06f1b73/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-the-solana-one-liner-open-d06f1b73)
+[![reward](https://make.fun/badge/u-hamsyh-the-solana-one-liner-open-d06f1b73/Xutep/makefun-u-hamsyh-the-solana-one-liner-open-d06f1b73/reward.svg)](https://make.fun/bounty/u-hamsyh-the-solana-one-liner-open-d06f1b73?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-the-solana-one-liner-open-d06f1b73)
+
 Deterministic, stdlib-only Python program. Running `main.py` writes a single
 line of copy pitching the Solana network to `/output/entry.txt`.
 
