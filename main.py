@@ -13,11 +13,25 @@ LINE = (
     "\u2014 no bank, no waiting room, just send and it\u2019s there."
 )
 
+MAX_CHARS = 200
+
+
+def validate_line(text: str) -> str:
+    """Gate the line the way the sealed scorer does: 1-200 chars, not blank."""
+    line = text.strip()
+    if not line:
+        raise ValueError("line must not be only whitespace")
+    if len(line) > MAX_CHARS:
+        raise ValueError(f"line is {len(line)} chars, over the {MAX_CHARS} cap")
+    return line
+
+
+def build_line() -> str:
+    return validate_line(LINE)
+
 
 def main() -> None:
-    text = LINE.strip()
-    assert 1 <= len(text) <= 200, f"line is {len(text)} chars, must be 1-200"
-    assert text.strip(), "line must not be only whitespace"
+    text = build_line()
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
         f.write(text + "\n")
